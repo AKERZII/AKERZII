@@ -19,10 +19,10 @@ Estoy aprendiendo todo el tiempo. La mayoría de lo que tengo acá son proyectos
 
 ## Proyectos
 
-- **[lighting-technology](https://github.com/AKERZII/lighting-technology)** - Laravel 12, Tailwind 4 y Alpine.js. Plataforma para una empresa de IoT: formulario de levantamiento técnico, panel de ingeniería con roles, notificaciones por correo y API REST con tokens.
-- **[productoapi](https://github.com/AKERZII/productoapi)** - Laravel 12 y Bootstrap 5. One Tap Laundry, una tienda online de tintorería con catálogo, carrito, pedidos con control de inventario y API con autenticación por tokens.
-- **[OneTapLaundry](https://github.com/AKERZII/OneTapLaundry)** - Laravel 10, MySQL y login con Google. Sistema de gestión para tintorería con roles y CRUDs de clientes, productos, categorías, colores y tipos de prenda. Tiene 39 pruebas automatizadas.
-- **[P-gina-web-NetMedicine](https://github.com/AKERZII/P-gina-web-NetMedicine)** - PHP 8, MySQL y JavaScript. Sistema de gestión hospitalaria con roles de administrador, médico y paciente, agenda y recetas. Usa consultas preparadas con PDO, CSRF y bcrypt.
+- **[lighting-technology](https://github.com/AKERZII/lighting-technology)** - Laravel 12, Tailwind 4 y Alpine.js. Plataforma para una empresa de IoT: formulario de levantamiento técnico, panel de ingeniería con roles, notificaciones por correo y API REST con tokens. [Demo](https://lighting-technology.vercel.app) (admin@lightingtechnology.test / password).
+- **[productoapi](https://github.com/AKERZII/productoapi)** - Laravel 12 y Bootstrap 5. One Tap Laundry, una tienda online de tintorería con catálogo, carrito, pedidos con control de inventario y API con autenticación por tokens. [Demo](https://productoapi.vercel.app) (demo@tintoreria.test / password).
+- **[OneTapLaundry](https://github.com/AKERZII/OneTapLaundry)** - Laravel 10, MySQL y login con Google. Sistema de gestión para tintorería con roles y CRUDs de clientes, productos, categorías, colores y tipos de prenda. Tiene 39 pruebas automatizadas. [Demo](https://onetap-laundry.vercel.app) (admin / password).
+- **[P-gina-web-NetMedicine](https://github.com/AKERZII/P-gina-web-NetMedicine)** - PHP 8, MySQL y JavaScript. Sistema de gestión hospitalaria con roles de administrador, médico y paciente, agenda y recetas. Usa consultas preparadas con PDO, CSRF y bcrypt. [Demo](https://netmedicine.vercel.app) (admin@redmedica.mx / Admin123!).
 - **[FinalProyectEST](https://github.com/AKERZII/FinalProyectEST)** - Java 21. App de consola para una tintorería con estructuras de datos propias (listas enlazadas, búsqueda y ordenamientos) y cálculo de notas de venta con descuentos e IVA.
 
 ## GitHub
