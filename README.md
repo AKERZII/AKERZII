@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy AKERZII 👋</h1>
-<p align="center"><strong>Desarrollador Full Stack · PHP / Laravel · APIs REST · Bases de datos</strong></p>
+<p align="center"><strong>Desarrollador Jr</strong></p>
 
 ---
 
