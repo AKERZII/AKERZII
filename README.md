@@ -1,17 +1,10 @@
-<h1 align="center">Hola, soy AKERZII 👋</h1>
-<p align="center"><strong>Desarrollador Jr</strong></p>
+# Hola, soy AKERZII
 
----
+Desarrollador Jr. Trabajo sobre todo con PHP y Laravel, hago APIs REST y manejo bases de datos relacionales. También me defiendo con Java y con el frontend usando Tailwind o Bootstrap.
 
-## Sobre mí
+Estoy aprendiendo todo el tiempo. La mayoría de lo que tengo acá son proyectos de gestión (tintorerías, hospitales, etc.), que es lo que más me ha tocado hacer.
 
-- 💻 Me especializo en desarrollo web con **PHP y Laravel**, diseño de **APIs REST** y modelado de bases de datos relacionales.
-- 🧩 También trabajo con **Java**, frontend con **Tailwind CSS / Bootstrap** y buenas prácticas de seguridad (autenticación, validación, prepared statements, CSRF).
-- 🎯 Me gusta convertir ideas en aplicaciones completas y funcionales: del modelo de datos a la interfaz, pasando por pruebas automatizadas y documentación.
-- 📚 Siempre aprendiendo nuevas herramientas y mejorando el código de mis proyectos.
-- 📫 Contacto: **juan.pablo.garibay.rmz@gmail.com**
-
-## 🛠️ Tecnologías
+## Tecnologías
 
 ![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -24,23 +17,19 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-11-3776AB?style=for-the-badge&logo=php&logoColor=white)
 
-## 🚀 Proyectos destacados
+## Proyectos
 
-| Proyecto | Stack | Descripción |
-|---|---|---|
-| [**lighting-technology**](https://github.com/AKERZII/lighting-technology) | Laravel 12 · Tailwind 4 · Alpine.js · REST API | Plataforma corporativa de captación y gestión de oportunidades IoT: formulario de levantamiento técnico, panel de ingeniería con roles, flujo de estados con notificaciones por correo y API REST protegida con tokens. |
-| [**productoapi**](https://github.com/AKERZII/productoapi) | Laravel 12 · Bootstrap 5 · Sass · Vite | **One Tap Laundry**: tienda en línea de servicios de tintorería con catálogo, carrito, cuentas de cliente, pedidos transaccionales con control de inventario y API REST con autenticación por tokens. |
-| [**OneTapLaundry**](https://github.com/AKERZII/OneTapLaundry) | Laravel 10 · Google OAuth · MySQL · Tailwind | Sistema de gestión para tintorería: login con Google, roles y CRUDs completos de clientes, productos, administradores, categorías, colores y tipos de prenda, con 39 pruebas automatizadas. |
-| [**P-gina-web-NetMedicine**](https://github.com/AKERZII/P-gina-web-NetMedicine) | PHP 8 · MySQL · PDO · JS | Sistema de gestión hospitalaria: roles (administrador, médico, paciente), agenda, recetas, médicos, hospitales y usuarios. Reforzado con consultas preparadas, CSRF, bcrypt y pruebas E2E. |
-| [**FinalProyectEST**](https://github.com/AKERZII/FinalProyectEST) | Java 21 | Aplicación de consola para tintorería con estructuras de datos propias: listas enlazadas, búsqueda lineal/binaria/recursiva, ordenamientos, cálculo de notas de venta con descuentos e IVA. |
+- **[lighting-technology](https://github.com/AKERZII/lighting-technology)** - Laravel 12, Tailwind 4 y Alpine.js. Plataforma para una empresa de IoT: formulario de levantamiento técnico, panel de ingeniería con roles, notificaciones por correo y API REST con tokens.
+- **[productoapi](https://github.com/AKERZII/productoapi)** - Laravel 12 y Bootstrap 5. One Tap Laundry, una tienda online de tintorería con catálogo, carrito, pedidos con control de inventario y API con autenticación por tokens.
+- **[OneTapLaundry](https://github.com/AKERZII/OneTapLaundry)** - Laravel 10, MySQL y login con Google. Sistema de gestión para tintorería con roles y CRUDs de clientes, productos, categorías, colores y tipos de prenda. Tiene 39 pruebas automatizadas.
+- **[P-gina-web-NetMedicine](https://github.com/AKERZII/P-gina-web-NetMedicine)** - PHP 8, MySQL y JavaScript. Sistema de gestión hospitalaria con roles de administrador, médico y paciente, agenda y recetas. Usa consultas preparadas con PDO, CSRF y bcrypt.
+- **[FinalProyectEST](https://github.com/AKERZII/FinalProyectEST)** - Java 21. App de consola para una tintorería con estructuras de datos propias (listas enlazadas, búsqueda y ordenamientos) y cálculo de notas de venta con descuentos e IVA.
 
-## 📊 Estadísticas de GitHub
+## GitHub
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AKERZII&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de AKERZII" height="165">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AKERZII&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes principales" height="165">
 </p>
 
----
-
-<p align="center"><em>Gracias por visitar mi perfil. ¡Explora los repositorios y no dudes en contactarme!</em></p>
+Si quieres contactarme, escríbeme a juan.pablo.garibay.rmz@gmail.com
